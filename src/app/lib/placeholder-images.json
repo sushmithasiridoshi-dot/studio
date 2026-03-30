@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract digital voting background",
+      "imageUrl": "https://picsum.photos/seed/voting/1200/800",
+      "imageHint": "abstract voting"
+    },
+    {
+      "id": "student-1",
+      "description": "Student candidate 1",
+      "imageUrl": "https://picsum.photos/seed/s1/400/400",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "student-2",
+      "description": "Student candidate 2",
+      "imageUrl": "https://picsum.photos/seed/s2/400/400",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "student-3",
+      "description": "Student candidate 3",
+      "imageUrl": "https://picsum.photos/seed/s3/400/400",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "student-4",
+      "description": "Student candidate 4",
+      "imageUrl": "https://picsum.photos/seed/s4/400/400",
+      "imageHint": "student portrait"
+    }
+  ]
+}
